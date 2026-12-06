@@ -1,0 +1,8 @@
+{
+  "version": "1.2.17",
+  "notes": "### Обновление лаунчера на Fedora 44\n\nLumatic 1.2.17 можно установить прямо из версии 1.2.16. Откройте «Настройки → Обновления», нажмите «Обновить и перезапустить» и подтвердите установку в окне Fedora. Лаунчер откроется снова с вашим профилем, мирами и настройками.\n\nДля первой установки доступен RPM для Fedora 44 x86_64.",
+  "url": "https://github.com/egorgurovv-wq/Lumatic-Pack/releases/download/lumatic-linux-1.2.17-fedora44/Lumatic-1.2.17-1.x86_64.rpm",
+  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaGpSb053K2loUXNiMURSNlRoMkdBU2JBamY0ZXlGNW1kbUxWVEZlWTRwdGEwTzVkUGdSanFMYXlUU2VaZ2JSeUxsUzh0bDU1Wklidld1MDUrV2RPMXpPT0haengydlFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTU5OTk5CWZpbGU6THVtYXRpYy0xLjIuMTctMS54ODZfNjQucnBtCXZlcnNpb246MS4yLjE3CmtzaExOY0xkS21CdC9tcjZyS0FJc0ZTblVPa2NaZHpTZHFSL29WMzdzcXV2ckdEVk12cThybzVrVnF0ekJSQW9OSXBoTmtOODVYeGM0N0tyWmhBcEFRPT0K",
+  "size": 249648579,
+  "sha256": "af66fcea2d87afffc82ffcb6d4f21e3a69384653bd9b55327e72198bdaa77298"
+}
